@@ -37,7 +37,7 @@ rows when nothing matches.
 
 ``` r
 owd_search("sanitation")
-#> # A tibble: 114 × 5
+#> # A tibble: 115 × 5
 #>    pkg_name            match_type dataset_name field       text                 
 #>    <chr>               <chr>      <chr>        <chr>       <chr>                
 #>  1 basisghana          package    NA           title       Basic Sanitation Inf…
@@ -50,7 +50,7 @@ owd_search("sanitation")
 #>  8 basisghana          package    NA           description This package compile…
 #>  9 cbssuitabilityhaiti package    NA           description This package contain…
 #> 10 chckapmalawi        package    NA           description This dataset capture…
-#> # ℹ 104 more rows
+#> # ℹ 105 more rows
 owd_search("water", fields = "variable_name")
 #> # A tibble: 173 × 5
 #>    pkg_name                     match_type dataset_name              field text 

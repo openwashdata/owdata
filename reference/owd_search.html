@@ -15,7 +15,7 @@ catalog size."><meta property="og:image" content="https://raw.githubusercontent.
 
     <a class="navbar-brand me-2" href="../index.html">owdata</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0.9004</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0.9005</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -82,7 +82,7 @@ text). Zero rows when nothing matches.</p>
     <div class="section level2">
     <h2 id="ref-examples">Examples<a class="anchor" aria-label="anchor" href="#ref-examples"></a></h2>
     <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="fu">owd_search</span><span class="op">(</span><span class="st">"sanitation"</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 114 × 5</span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 115 × 5</span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>    pkg_name            match_type dataset_name field       text                 </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>    <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>               <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>      <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>        <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>       <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>                </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 1</span> basisghana          package    <span style="color: #BB0000;">NA</span>           title       Basic Sanitation Inf…</span>
@@ -95,7 +95,7 @@ text). Zero rows when nothing matches.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 8</span> basisghana          package    <span style="color: #BB0000;">NA</span>           description This package compile…</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;"> 9</span> cbssuitabilityhaiti package    <span style="color: #BB0000;">NA</span>           description This package contain…</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">10</span> chckapmalawi        package    <span style="color: #BB0000;">NA</span>           description This dataset capture…</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># ℹ 104 more rows</span></span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># ℹ 105 more rows</span></span>
 <span class="r-in"><span><span class="fu">owd_search</span><span class="op">(</span><span class="st">"water"</span>, fields <span class="op">=</span> <span class="st">"variable_name"</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 173 × 5</span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>    pkg_name                     match_type dataset_name              field text </span>
