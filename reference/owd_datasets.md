@@ -35,7 +35,7 @@ owd_datasets()
 #>  2 basisghana     basisghana   Basi… The BaSIS …   1618     10                10
 #>  3 basisghana     ghanapop     Ghan… This datas…    260      9                 9
 #>  4 biogasoutcome… biogasoutco… Qual… This datas…   5963      5                 5
-#>  5 boreholeforen… boreholefor… bore… This datas…    445     38                44
+#>  5 boreholeforen… boreholefor… bore… This datas…    203     44                44
 #>  6 boreholefuncm… boreholefun… bore… The data i…    108     17                17
 #>  7 boreholelabda… boreholelab… Wate… This datas…     32     53                53
 #>  8 breathablepit… breathablep… NA    NA            3132      8                 8
@@ -47,6 +47,6 @@ owd_datasets(pkg = "washmalawi")
 #> # A tibble: 1 × 9
 #>   pkg_name   dataset_name title      description n_rows n_vars n_vars_dictionary
 #>   <chr>      <chr>        <chr>      <chr>        <int>  <int>             <int>
-#> 1 washmalawi washmalawi   SDG House… This datas…  23112     27                26
+#> 1 washmalawi washmalawi   SDG House… This datas…  23112     25                25
 #> # ℹ 2 more variables: csv_url <chr>, xlsx_url <chr>
 ```
