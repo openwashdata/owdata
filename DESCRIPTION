@@ -1,6 +1,6 @@
 Package: owdata
 Title: Index of openwashdata R Data Packages
-Version: 0.1.0.9005
+Version: 0.1.0.9006
 Authors@R: c(
     person("Lars", "Schöbitz", , "lschoebitz@ethz.ch", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0003-2196-5015")),
@@ -27,12 +27,12 @@ Imports:
 Language: en-GB
 LazyData: true
 Config/Needs/website: rmarkdown, brand.yml
-Date: 2026-11-30
+Date: 2026-12-07
 BugReports: https://github.com/openwashdata/owdata/issues
 Config/Needs/harvest: desc, cffr, gh, jsonlite
 Depends: 
     R (>= 3.5)
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2
 Config/washr/funding: This project was funded by the [Open Research Data Program of the ETH Board](https://ethrat.ch/en/eth-domain/open-research-data/).
 Config/washr/analytics-domain: openwashdata.github.io
 Config/washr/doi-provider: zenodo
