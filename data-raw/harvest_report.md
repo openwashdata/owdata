@@ -1,8 +1,8 @@
 # Harvest report
 
-Run: 2026-12-07T12:43:56Z (backend: github)
+Run: 2026-12-14T18:30:49Z (backend: github)
 
-Packages: 60 (49 published). Datasets: 78. Variables: 2649.
+Packages: 60 (49 published). Datasets: 76. Variables: 2614.
 
 ## Deltas since previous committed run
 
